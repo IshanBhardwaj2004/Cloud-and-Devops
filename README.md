@@ -1,6 +1,6 @@
 # Simple Calculator
 
-A command-line calculator application written in Python that performs basic arithmetic operations.And Perform All basics math Operations.
+This is the combined and correct README content after merging feature-a and feature-b.
 
 ## Features
 
